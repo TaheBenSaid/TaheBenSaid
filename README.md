@@ -32,7 +32,7 @@ Give me the problem and I'll hand you the product: the scope, the architecture, 
     <td align="center"><a href="https://play.google.com/store/apps/details?id=com.softylines.chichkhan"><img src="assets/apps/chichkhan.png" width="64" alt=""><br><sub><b>Chichkhan</b></sub></a><br><sub>ordering</sub></td>
     <td align="center"><a href="https://play.google.com/store/apps/details?id=com.digicoser.boritos"><img src="assets/apps/boritos.png" width="64" alt=""><br><sub><b>Boritos</b></sub></a><br><sub>ordering</sub></td>
     <td align="center"><a href="https://play.google.com/store/apps/details?id=com.softylines.studenthelp"><img src="assets/apps/watawanou.png" width="64" alt=""><br><sub><b>وتعاونوا</b></sub></a><br><sub>student help</sub></td>
-    <td align="center"><a href="https://pub.dev/packages/bmdrm_mobile"><b>BMDRM SDK</b></a><br><sub>video DRM for Flutter, iOS and Android</sub></td>
+    <td align="center"><a href="https://pub.dev/packages/bmdrm_mobile"><img src="assets/apps/bmdrm.png" width="64" alt=""><br><sub><b>BMDRM SDK</b></sub></a><br><sub>video DRM for Flutter, iOS and Android</sub></td>
   </tr>
 </table>
 
